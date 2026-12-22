@@ -26,6 +26,8 @@
 
 **[2026 años en 2 hitos](https://github.com/kurcitoprogramador/hitos-2026)**. Una línea de tiempo que apuesta por la imprenta e internet. [Abrir la página](https://kurcitoprogramador.github.io/hitos-2026/)
 
+Y unos frasquitos más chicos:
+
 | Proyecto | De qué va | Pruébalo |
 |---|---|---|
 | Sabrinna Polgar | Le copié el comportamiento a los amigos de mi hermana para que ella les gane a todos | [Abrir](https://sabrinna-polgar.vercel.app/) |
@@ -42,7 +44,7 @@
 
 Las saqué de Wikimedia Commons, las recorté y les cambié el color.
 
-- [Rueda de memoria de Giordano Bruno](https://commons.wikimedia.org/wiki/File:Opera_Latine_Conscripta,_Volume_2_-_p123.png), diseño de 1582, tomada de *Opera Latine Conscripta*, vol. 2 (Nápoles, 1879-1891). Dominio público.
+- [Rueda de memoria de Giordano Bruno](https://commons.wikimedia.org/wiki/File:Opera_Latine_Conscripta,_Volume_2_-_p123.png), diseño de 1582 (*De umbris idearum*), tomada de la reedición en *Opera Latine Conscripta*, vol. II, parte 1 (Nápoles, 1886). Dominio público.
 - [Pragmática sobre los diez días del año](https://commons.wikimedia.org/wiki/File:Pragm%C3%A1ticaCalendarioFelipeII_1583-1584_P%C3%A1gina_1.jpg), de Felipe II, impresa en Lima por Antonio Ricardo en 1584. Ejemplar de la John Carter Brown Library. Dominio público.
 - [Impressio Librorum](https://commons.wikimedia.org/wiki/File:New_Inventions_of_Modern_Times_-Nova_Reperta-,_The_Invention_of_Book_Printing,_plate_4_MET_DP841130.jpg), grabado de Jan Collaert I sobre un dibujo de Johannes Stradanus, hacia 1600. The Metropolitan Museum of Art, CC0.
-- [Boceto de los cuatro primeros nodos de ARPANET](https://commons.wikimedia.org/wiki/File:A_sketch_of_the_ARPANET_in_December_1969.png), DARPA, diciembre de 1969. Dominio público.
+- [Boceto de los cuatro primeros nodos de ARPANET](https://commons.wikimedia.org/wiki/File:A_sketch_of_the_ARPANET_in_December_1969.png), diciembre de 1969, publicado por DARPA, que en ese entonces se llamaba ARPA. Dominio público según Wikimedia Commons.
