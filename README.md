@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="perfil.svg" alt="Hola, soy Kurt y encurto ideas: grappling No-Gi, cubo a ciegas y apps para entrenar la cabeza" width="100%">
+<img src="perfil.svg" alt="Un frasco de encurtidos con un arbolito adentro. No-Gi, 3-style, datos, cálculo mental" width="100%">
 
 </div>
-
-Hago apps pequeñas para aprender cosas que me gustan. Si algo me cuesta en el tatami, con el cubo o con los números, termina convertido en una página que se abre y ya.
 
 ## El frasco principal
 
