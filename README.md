@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="perfil.svg" alt="Un frasco de encurtidos con un arbolito adentro. No-Gi, 3-style, datos, cálculo mental" width="100%">
+<img src="perfil.svg" alt="Encurto cosas. No-Gi, 3-style, datos, cálculo mental" width="100%">
 
 <sub><i>lo que no mido no puedo mejorar</i></sub>
 
