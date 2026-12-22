@@ -32,7 +32,7 @@ Y unos frasquitos más chicos:
 |---|---|---|
 | Sabrinna Polgar | Le copié el comportamiento a los amigos de mi hermana para que ella les gane a todos | [Abrir](https://sabrinna-polgar.vercel.app/) |
 | Piso 3 Palmeras (Facturación) | Una oficina en 3D para seguir un proceso de facturación paso a paso | [Abrir](https://piso-3-palmeras-facturacion.vercel.app/) |
-| Baños de la ofi | Saber si el baño está libre con una etiqueta NFC | [Abrir](https://nfc-bano-libre.vercel.app/) |
+| NFC Baño Libre | Baños de la ofi | [Abrir](https://nfc-bano-libre.vercel.app/) |
 
 ## Ahora mismo
 
