@@ -19,7 +19,7 @@
 | [Calendario Mental](https://github.com/kurcitoprogramador/calendario-mental) | Entrenar a calcular de cabeza en qué día de la semana cae una fecha | [Abrir](https://kurcitoprogramador.github.io/calendario-mental/) |
 | [3Style Trainer](https://github.com/kurcitoprogramador/3style-trainer) | Practicar 3-style y memorización para resolver el cubo a ciegas | [Abrir](https://kurcitoprogramador.github.io/3style-trainer/) |
 | [2026 años en 2 hitos](https://github.com/kurcitoprogramador/hitos-2026) | Una línea de tiempo que apuesta por la imprenta e internet | [Abrir](https://kurcitoprogramador.github.io/hitos-2026/) |
-| Sabrinna Polgar | Una mesa de práctica de ajedrez, con un panda que te acompaña jugada a jugada | [Abrir](https://sabrinna-polgar.vercel.app/) |
+| Sabrinna Polgar | Le copié el comportamiento a los amigos de mi hermana para que ella les gane a todos | [Abrir](https://sabrinna-polgar.vercel.app/) |
 | Piso 3 Palmeras (Facturación) | Una oficina en 3D para seguir un proceso de facturación paso a paso | [Abrir](https://piso-3-palmeras-facturacion.vercel.app/) |
 | NFC Baño Libre | Saber si el baño está libre con una etiqueta NFC | [Abrir](https://nfc-bano-libre.vercel.app/) |
 
