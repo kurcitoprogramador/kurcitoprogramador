@@ -35,7 +35,6 @@ Y unos frasquitos más chicos:
 | Proyecto | De qué va | Pruébalo |
 |---|---|---|
 | Sabrinna Polgar | Le copié el comportamiento a los amigos de mi hermana para que ella les gane a todos | [Abrir](https://sabrinna-polgar.vercel.app/) |
-| Piso 3 Palmeras (Facturación) | Una oficina en 3D para seguir un proceso de facturación paso a paso | [Abrir](https://piso-3-palmeras-facturacion.vercel.app/) |
 | NFC Baño Libre | Saber si los baños de la ofi están libres con una etiqueta NFC | [Abrir](https://nfc-bano-libre.vercel.app/) |
 
 ## Ahora mismo
