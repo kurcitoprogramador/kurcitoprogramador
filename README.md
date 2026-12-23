@@ -16,6 +16,8 @@
 
 <img src="img/arbol.webp" alt="Árbol de lo que he podido hacer, con raíces de datos, reglas y herramientas. Anticipar: qué cliente atender primero, qué cobros revisar antes, cuándo llega la temporada alta. Cuadrar: cierre de mes sin copiar y pegar, ventas que no cuadran, corregir sin perder el historial. Ordenar: un solo lugar para buscar, proveedores repetidos, quién sigue en cada solicitud. Aprender jugando: grappling No-Gi en 3D, el cubo Rubik a ciegas, qué día de la semana cayó." width="100%">
 
+<img src="img/video-perfil.webp" alt="Video corto: una cámara detecta una mano abierta, marca sus puntos y la persona desaparece de la pantalla" width="100%">
+
 ## Otros frascos
 
 <a href="https://kurcitoprogramador.github.io/3style-trainer/"><img src="img/banner-3style.webp" alt="3Style Trainer: cubo a ciegas con pares de letras, sobre una rueda de memoria de Giordano Bruno de 1582" width="100%"></a>
